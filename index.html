@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mufeeda KP — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">MK</div>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <div class="overlay"></div>
+    <div class="home-content">
+      <h1>Hi — I’m <span class="highlight">Mufeeda KP</span></h1>
+      
+        <h3>Full Stack Developer</h3>
+      <p>I love building modern, fast, and responsive web applications.</p>
+      
+      <div class="buttons">
+        <button class="btn primary" onclick="scrollToSection('contact')">Let's Connect</button>
+        <button class="btn secondary" onclick="scrollToSection('projects')">View Projects</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="about">
+    <h1 class="section-title">About Me</h1>
+    <div class="about-content">
+      <img src="profile.jpg" alt="Profile Photo" class="profile-pic" />
+      <div>
+        <p>
+           Hey, 
+I’m a trainee at Bridgeon, fresh out of a diploma in Computer Engineering. I’m obsessed with turning ideas into clean, interactive web experiences. I love coding front‑end (HTML, CSS, JavaScript) and I’m diving into back‑end , because I want to become a full‑stack web programmer.
+          I'm a passionate developer ,
+          currently focusing on Python Full Stack Development.
+        </p><br><br>
+        <h1>Skills</h1>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <h1>Projects</h1>
+    <div class="project-grid">
+      <div class="project-card gradient-green">
+        <h3>Sentiment Analysis System</h3>
+        <p>
+          Python + Naïve Bayes project to analyze text and emoji sentiments,
+          visualize data with charts, and provide sentiment labels.
+        </p>
+      </div>
+      <div class="project-card gradient-blue">
+        <h3>Trivago clone Website</h3>
+        <p>
+          A clone website of Trivago using HTML and CSS.
+        </p>
+      </div>
+      <div class="project-card gradient-purple">
+        <h3>Bank Balance website</h3>
+        <p>
+          A simple JavaScript website that adds, withdraws, and updates balance in real time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h1>Contact Me</h1>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <ul class="contact-list">
+            <li> Email: <a href="mufeedhamufi555@gmail.com">mufeedhamufi555@gmail.com</a></li>
+            <li> Phone: <a href="tel:+917736536163">+91 7736536163</a></li>
+            
+            
+            <li> GitHub: <a href="https://github.com/mufeedaa-kp" target="_blank" rel="noreferrer">github.com/mufeedaa-kp</a></li>
+          </ul>
+        </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>© 2025 Mufeeda KP. All Rights Reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

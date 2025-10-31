@@ -1,0 +1,242 @@
+/* === GENERAL === */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: hsl(56, 43%, 79%);
+  background-color: rgba(13, 13, 18, 0.4);
+  scroll-behavior: smooth;
+}
+.home {
+  background: url("background.jpg") no-repeat center center/cover;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Add a dark overlay for better text visibility */
+.home .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(14, 14, 19, 0.4); /* adjust darkness */
+  z-index: 1;
+}
+
+/* Ensure content appears above the overlay */
+.home-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  color: #fff;
+}
+
+/* === HEADER === */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 10px 20px;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #d7cf5d;
+}
+nav a {
+  color: whitesmoke;
+  text-decoration: none;
+  margin: 0 25px;
+  transition: color 0.3s;
+}
+nav a:hover, nav a.active {
+  color: #d7cf5d;
+}
+
+/* === SECTIONS === */
+.section {
+  padding: 100px 20px;
+  text-align: center;
+}
+.about {
+  background-color: #121212;
+}
+
+/* === HOME SECTION === */
+.home {
+  background: url("backgroundd.jpg") no-repeat center center/cover;
+  min-height: 100vh;
+  position: relative;
+}
+.home .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(21, 21, 20, 0.5);
+}
+.home-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 150px auto;
+}
+.highlight {
+  color: #d7cf5d;
+}
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  margin: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.primary {
+  background-color: #d7cf5d;
+  color: #111;
+}
+.secondary {
+  background-color: transparent;
+  border: 2px solid #d7cf5d;
+  color: #d7cf5d;
+}
+
+/* ===== About Section ===== */
+.about {
+  padding: 4rem 8%;
+}
+
+.about h1{
+  color: #d7cf5d;
+}
+.about-content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #d7cf5d;
+}
+
+.about-content p {
+  max-width: 600px;
+  color: whitesmoke;
+  margin-bottom: 1rem;
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  
+}
+
+.skills li {
+  background-color: #d7cf5d;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #d7cf5d;
+  color: black;
+  font-size: 0.9rem;
+}
+
+
+/* === PROJECTS === */
+.projects {
+  background-color: #121212;
+}
+.projects h1{
+  color: #d7cf5d;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+.project-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: black;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.gradient-green {
+  background: linear-gradient(135deg, #e2dfb7, #ded76f);
+}
+.gradient-blue {
+  background: linear-gradient(135deg, #d9d37b, #c2b942);
+}
+.gradient-purple {
+  background: linear-gradient(135deg,  #dfd87b, #e1d30e);
+}
+
+/* === CONTACT === */
+.contact{
+  background-color: #121212;
+  color: #d7cf5d;
+}
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+.contact-form button {
+  width: 150px;
+  align-self: center;
+}
+.contact-info {
+  margin-top: 30px;
+}
+
+/* === FOOTER === */
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* === CONTACT LINKS  === */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  margin: 8px 0; 
+}
+
+.contact-list a {
+  color: #d7cf5d; 
+  text-decoration: none; 
+  transition: color 0.3s ease;
+}
+
+.contact-list a:hover {
+  color: #ffffff;
+}
